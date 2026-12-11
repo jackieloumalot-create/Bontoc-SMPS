@@ -4,7 +4,7 @@ import { ArrowRight, FileUp, LockKeyhole, QrCode, Search, ShieldCheck, Usb } fro
 import { DEMO_SHOP } from '../data/demo'
 
 export default function Home() {
-  const shopUploadUrl = `${window.location.origin}/upload?shop=${DEMO_SHOP.id}`
+  const shopUploadUrl = `${window.location.origin}${import.meta.env.BASE_URL}upload?shop=${DEMO_SHOP.id}`
 
   return (
     <>
