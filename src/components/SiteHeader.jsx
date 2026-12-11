@@ -9,7 +9,9 @@ export default function SiteHeader() {
         <Brand />
         <nav className="desktop-nav" aria-label="Main navigation">
           <NavLink to="/" end>Home</NavLink>
-          <a href="/#how-it-works">How it works</a>
+
+          <link to="/#how-it-works">How it works</link>
+          
           <Link className="nav-track" to="/track">Track a request</Link>
         </nav>
         <Link className="button button-primary header-cta" to="/upload">
