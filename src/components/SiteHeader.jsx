@@ -10,7 +10,7 @@ export default function SiteHeader() {
         <nav className="desktop-nav" aria-label="Main navigation">
           <NavLink to="/" end>Home</NavLink>
 
-          <link to="/#how-it-works">How it works</link>
+          <Link to="/#how-it-works">How it works</Link>
           
           <Link className="nav-track" to="/track">Track a request</Link>
         </nav>
